@@ -153,6 +153,7 @@ console.log(jobOpenings)
   
   return (
     <div className='parent'>
+      {/* here is according to the array object */}
       {/* <User name={arr[0]} />
       <User name='Niks' />
       <User name='Jhenss' /> */}
